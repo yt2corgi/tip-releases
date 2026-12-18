@@ -12,7 +12,7 @@ Hand drawn cursors for Windows with a gravity mode that makes your cursor hang a
 
 ## Install
 
-1. Open **[Releases](https://github.com/yt2corgi/tip-releases/releases/latest)** and download `Tip-Setup.exe`
+1. Open **[Releases](https://github.com/yt2corgi/tip-releases/releases/latest)** and download the `Tip-Setup` file
 2. Run it · Tip installs and opens by itself
 3. If Windows shows "Windows protected your PC" click **More info** then **Run anyway** (Tip is not code signed yet)
 
